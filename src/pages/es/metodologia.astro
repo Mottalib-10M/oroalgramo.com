@@ -16,8 +16,8 @@ const s = (k: string, t: string) => srcLink(k, lang, t);
 const b = P.irpf.brackets;
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'Metodología', description, path, lang }), breadcrumbSchema([{ name: 'Inicio', path: route('home', lang) }, { name: 'Metodología', path }])]} breadcrumbs={[{ label: 'Metodología' }]}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Cómo calculamos</h1></header>
   <article class="prose prose-slate max-w-none">
-    <h1>Cómo calculamos</h1>
     <p>Todas las calculadoras funcionan en tu navegador: lo que escribes no se envía ni se guarda. Normas leídas en el BOE el {displayDate(P.retrieved_at, 'es-ES')}.</p>
     <h2>La fórmula</h2>
     <p>Valor del metal = peso en gramos × ley ÷ 1000 × precio del gramo de metal puro. El precio del gramo es el de la onza troy dividido entre {dec(OZ, 7, lang)} gramos (<Fragment set:html={s('nistB9', 'NIST, guía del SI')} />). Es un valor de metal: una joya puede valer más por su diseño o su firma, y un comprador paga menos porque funde, refina y cobra su margen.</p>

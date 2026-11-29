@@ -12,8 +12,8 @@ const description = 'Oro al Gramo is published by Radif Partners: free calculato
 const s = (k: string, t: string) => srcLink(k, lang, t);
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[organizationSchema(lang), profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">About this site</h1></header>
   <article class="prose prose-slate max-w-none">
-    <h1>About this site</h1>
     <p>{AUTHOR_DESC.en}</p>
     <h2>Why {SITE_NAMES[lang]} exists</h2>
     <p>Anyone in Spain looking up what their gold is worth mostly finds international templates run through a translator, with prices that disagree from one table to the next and nothing about Spanish hallmarks, or shops that only quote in store. Here the metal price carries its time, every fineness is one Spanish law allows, and a buyer's offer becomes the share of the metal it really pays.</p>

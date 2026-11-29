@@ -12,8 +12,8 @@ const description = 'Oro al Gramo lo publica Radif Partners: calculadoras gratui
 const s = (k: string, t: string) => srcLink(k, lang, t);
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[organizationSchema(lang), profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Inicio', path: route('home', lang) }, { name: 'Quiénes somos', path }])]} breadcrumbs={[{ label: 'Quiénes somos' }]}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Quiénes somos</h1></header>
   <article class="prose prose-slate max-w-none">
-    <h1>Quiénes somos</h1>
     <p>{AUTHOR_DESC.es}</p>
     <h2>Por qué existe {SITE_NAMES[lang]}</h2>
     <p>Quien busca cuánto vale su oro en España encuentra sobre todo plantillas internacionales traducidas, con precios que no cuadran entre una tabla y otra y sin nada sobre las leyes españolas, o comercios que solo dan su precio en tienda. Aquí el precio del metal lleva su hora, cada ley es la que fija la ley española y la oferta de un comprador se convierte en el porcentaje del metal que paga de verdad.</p>

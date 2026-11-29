@@ -37,10 +37,12 @@ const start = lang === 'es'
   : [[route('offer', lang), 'I have an offer to check'], [route('lote', lang), 'Several pieces, mixed fineness'], [route('irpf', lang), 'Tax when I sell'], [route('plata', lang), '925 sterling silver']];
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={x.faqs} sources={sources}>
+  <Fragment slot="bandeau">
   <h1 class="mb-1 text-[1.6rem] font-bold leading-tight text-navy-900 sm:text-3xl">{x.h1}</h1>
   <p class="mb-3 text-navy-700">{x.lead}</p>
   <p class="mb-3 rounded-lg border border-accent-200 bg-accent-50/60 px-3 py-2 text-navy-900" data-prix-du-jour set:html={prix} />
-  <div class="mb-4" data-outil><Tool client:load tool="board" lang={lang} idp="b" ley={750} grams={10} /></div>
+  <div data-outil><Tool client:load tool="board" lang={lang} idp="b" ley={750} grams={10} /></div>
+  </Fragment>
   <aside class="mb-8 rounded-lg border border-accent-200 bg-accent-50/60 p-4" data-chrome aria-label={lang === 'es' ? 'Empieza por tu caso' : 'Start from your situation'}>
     <p class="mb-2 font-semibold text-navy-900">{lang === 'es' ? '¿Tu caso es otro? Empieza por aquí' : 'A different situation? Start here'}</p>
     <ol class="grid list-decimal gap-1 pl-5 text-sm font-medium sm:grid-cols-2">

@@ -16,8 +16,8 @@ const s = (k: string, t: string) => srcLink(k, lang, t);
 const b = P.irpf.brackets;
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'Method', description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'Method', path }])]} breadcrumbs={[{ label: 'Method' }]}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">How we work it out</h1></header>
   <article class="prose prose-slate max-w-none">
-    <h1>How we work it out</h1>
     <p>Every calculator runs in your browser: nothing you type is sent or stored. Laws read in the Spanish Official Gazette on {displayDate(P.retrieved_at, 'en-GB')}.</p>
     <h2>The formula</h2>
     <p>Metal value = weight in grams × fineness ÷ 1,000 × price of a gram of pure metal. The gram price is the troy ounce price divided by {dec(OZ, 7, lang)} grams (<Fragment set:html={s('nistB9', 'NIST guide to the SI')} />). It is a metal value: a piece of jewellery can be worth more for its design or maker, and a buyer pays less because it melts, refines and takes a margin.</p>

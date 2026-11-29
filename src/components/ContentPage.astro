@@ -32,12 +32,14 @@ const sources = [...new Set(['goldApi', ...page.sources])].map((k) => ({ name: P
 const tp = page.toolProps ?? {};
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={x.faqs} related={related} sources={sources} breadcrumbs={[{ label: x.nav }]}>
+  <Fragment slot="bandeau">
+  <h1 class="mb-2 text-[1.6rem] font-bold leading-tight text-navy-900 sm:text-3xl">{x.h1}</h1>
+  <Clamp text={x.resume} lang={lang} id={`clamp-${page.id}`} label={ui.readMore} class="mb-3" />
+  <div data-outil>
+    <Tool client:load tool={page.tool} lang={lang} idp={page.id.slice(0, 3)} {...tp} />
+  </div>
+  </Fragment>
   <article>
-    <h1 class="mb-2 text-[1.6rem] font-bold leading-tight text-navy-900 sm:text-3xl">{x.h1}</h1>
-    <Clamp text={x.resume} lang={lang} id={`clamp-${page.id}`} label={ui.readMore} class="mb-3" />
-    <div data-outil class="mb-8">
-      <Tool client:load tool={page.tool} lang={lang} idp={page.id.slice(0, 3)} {...tp} />
-    </div>
     <div class="prose prose-slate max-w-none">
       {parts.map((p, i) => i % 2 === 0 ? <Fragment set:html={p} /> : <div id={p} class="not-prose my-6 scroll-mt-20" data-chrome><Tool client:load tool={p} lang={lang} idp={`m${i}`} {...tp} mini /></div>)}
     </div>

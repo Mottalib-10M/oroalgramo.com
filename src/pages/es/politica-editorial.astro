@@ -6,8 +6,8 @@ import { displayDate } from '../../lib/format';
 const lang = 'es';
 ---
 <PageLayout title={`Política editorial de ${SITE_NAMES[lang]}: fuentes y correcciones`} description="De dónde salen el precio del oro, las leyes y los tipos del IRPF, en qué orden pesan las fuentes, cómo probamos las calculadoras y qué hacemos si algo está mal." lang={lang} noindex={true} breadcrumbs={[{ label: 'Política editorial' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Política editorial y correcciones</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Política editorial y correcciones</h1>
     <p>Vender oro por debajo de su valor por una ley mal leída o un precio desfasado cuesta dinero. Esta página dice de dónde sale cada dato y qué hacemos cuando algo falla.</p>
     <h2>Responsable</h2><p>{AUTHOR_NAME} responde del contenido y de las calculadoras. Contacto: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>Orden de las fuentes</h2>

@@ -6,8 +6,8 @@ import { displayDate } from '../../lib/format';
 const lang = 'en';
 ---
 <PageLayout title={`${SITE_NAMES[lang]} editorial policy: sources and corrections`} description="Where the gold price, the finenesses and the Spanish income tax rates come from, which sources rank first, how the calculators are tested and how errors get fixed." lang={lang} noindex={true} breadcrumbs={[{ label: 'Editorial policy' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Editorial policy and corrections</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Editorial policy and corrections</h1>
     <p>Selling gold too cheaply because of a misread hallmark or a stale price costs real money. This page says where each figure comes from and what we do when something is wrong.</p>
     <h2>Who is responsible</h2><p>{AUTHOR_NAME} answers for the content and the calculators. Contact: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>Order of sources</h2>

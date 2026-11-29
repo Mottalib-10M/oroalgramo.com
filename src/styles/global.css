@@ -150,16 +150,19 @@ header nav[aria-label] a[class*="border"]:not(#mobile-menu a) { border-color:rgb
 header nav[aria-label] img { background:#fff; border-radius:8px; padding:2px; }
 header nav[aria-label] .nav-dropdown-panel, #mobile-menu { background:#fff !important; }
 header nav[aria-label] .nav-dropdown-panel a, #mobile-menu a, #mobile-menu button, #mobile-menu span { color:#0F172A !important; }
-/* Bandeau héros pleine largeur dans la couleur forte */
-main header:has(> h1) { background:#AA151B !important; box-shadow:0 0 0 100vmax #AA151B; clip-path:inset(-3rem -100vmax 0 -100vmax); margin-bottom:0 !important; padding-top:.25rem !important; padding-bottom:1.5rem !important; border:0 !important; }
-main header:has(> h1) h1, main header:has(> h1) h1 *, main header:has(> h1) p, main header:has(> h1) li, main header:has(> h1) label, main header:has(> h1) small, main header:has(> h1) strong, main header:has(> h1) span:not([class*="bg-"]) { color:#fff !important; }
-main header:has(> h1) h1 { letter-spacing:-0.02em; }
-main header:has(> h1) a { color:#fff !important; text-decoration:underline; text-decoration-color:#F1BF00; text-decoration-thickness:2px; }
-main header:has(> h1) [class*="bg-"] { color:#0F172A !important; }
-main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]) { background:#AA151B !important; box-shadow:0 0 0 100vmax #AA151B; clip-path:inset(0 -100vmax); margin-top:0 !important; margin-bottom:0 !important; padding-top:.75rem; padding-bottom:.75rem; }
-main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]), main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]) *:not(main [class*="bg-"] *):not([class*="bg-"]):not(input):not(select):not(textarea):not(option) { color:#fff !important; }
-main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]) a { text-decoration:underline; text-decoration-color:#F1BF00; }
-main [data-outil] { background:#AA151B !important; box-shadow:0 0 0 100vmax #AA151B; clip-path:inset(0 -100vmax); padding-bottom:2.25rem !important; margin-bottom:2.25rem !important; border:0 !important; }
+/* Bandeau unique (2026-11-29, recette « bandeau unique ») : [data-bandeau] porte fil d'Ariane, titre, chapeau, prix du jour et simulateur de tête ; un seul conteneur peint, sur toutes les pages. */
+main [data-bandeau] { background:#AA151B; }
+main [data-bandeau] > div { padding-bottom:1.5rem; display:flow-root; }
+main [data-bandeau] > div:has(> [data-outil]) { padding-bottom:2.25rem; }
+main [data-bandeau] :is(nav[aria-label], nav[aria-label] *) { color:#fff !important; }
+main [data-bandeau] nav[aria-label] a:not(#z) { color:#fff !important; text-decoration:underline; text-decoration-color:rgba(255,255,255,.6); text-underline-offset:3px; }
+main [data-bandeau] > div > :is(h1, header) { padding-top:.9rem; letter-spacing:-0.02em; }
+main [data-bandeau] > div > header { margin-bottom:0 !important; padding-bottom:.5rem; }
+main [data-bandeau] > div > :is(h1, p:not([data-prix-du-jour]), .clamp, header), main [data-bandeau] > div > :is(p:not([data-prix-du-jour]), .clamp, header) :is(h1,p,span,label,a,strong,em,small,li) { color:#fff !important; }
+main [data-bandeau] > div > :is(p:not([data-prix-du-jour]), .clamp, header) a:not(#z) { color:#fff !important; text-decoration:underline; text-decoration-color:#F1BF00; text-decoration-thickness:2px; }
+main [data-bandeau] p[data-prix-du-jour] { background:#FFF7D6 !important; border:0 !important; border-left:6px solid #F1BF00 !important; margin-bottom:1rem !important; color:#0F172A !important; }
+main [data-bandeau] p[data-prix-du-jour] * { color:#0F172A !important; }
+main [data-bandeau] [data-outil] { margin-top:0 !important; margin-bottom:0 !important; border:0 !important; }
 main [data-outil] [data-chrome]:not([data-chrome] [data-chrome]), main [data-outil][data-chrome] > * { background:#fff !important; border:0 !important; border-top:6px solid #F1BF00 !important; border-radius:14px !important; }
 main [data-outil][data-chrome] { padding:0 !important; }
 main [data-outil][data-chrome] > * { padding:1rem; }
@@ -170,7 +173,7 @@ main [data-outil] :is([class*="text-navy-4"],[class*="text-navy-5"],[class*="tex
 /* Chiffres-résultats grands, dans l'accent, sur fond teinté */
 main [aria-live] :is([class*="text-2xl"],[class*="text-3xl"],[class*="text-4xl"]):not([class*="text-white"]), main [data-resultat] :is([class*="text-2xl"],[class*="text-3xl"]) { font-size:2.1rem !important; line-height:1.15 !important; color:#AA151B !important; background:#F9EFEF; border-radius:8px; padding:.05em .3em; }
 /* Sections alternées blanc / teinte */
-main [data-outil] ~ :is(div,section):nth-of-type(odd) { background:#F3DEDF; box-shadow:0 0 0 100vmax #F3DEDF; clip-path:inset(0 -100vmax); padding-top:1.5rem; padding-bottom:1.5rem; }
+main [data-bandeau] ~ div > :is(div.prose, div.prose ~ section:nth-of-type(odd)), main [data-bandeau] ~ div > article > div.prose { background:#F3DEDF; box-shadow:0 0 0 100vmax #F3DEDF; clip-path:inset(0 -100vmax); padding-top:1.5rem; padding-bottom:1.5rem; }
 main .prose h2, main section > h2, main h2.text-2xl { color:#AA151B !important; border-left:8px solid #F1BF00; padding-left:.6rem; }
 main h3 { color:#AA151B; }
 main :is(div,section) :is([class*="text-navy-4"],[class*="text-navy-5"],[class*="text-gray-4"],[class*="text-gray-5"],[class*="text-slate-4"],[class*="text-slate-5"]):not([data-outil] *):not(header *):not(main header:has(> h1) *):not(main header:has(> h1)) { color:#334155 !important; }
@@ -196,14 +199,12 @@ footer, footer *:not(svg):not(path) { color:#E5E7EB !important; border-color:rgb
 footer a { color:#fff !important; text-decoration:underline; text-decoration-color:#F1BF00; }
 footer [class*="bg-"]:not([aria-hidden]) { background:transparent !important; }
 main [data-outil] :is([data-chrome],[data-outil]) :is(p,span,div,strong,output,dd):is([class*="text-3xl"],[class*="text-4xl"],[class*="text-5xl"]):not([class*="text-white"]):not([class*="bg-accent-5"]):not([class*="bg-accent-6"]):not([class*="bg-accent-7"]):not(h1), main [data-outil][data-chrome] :is(p,span,div,strong,output,dd):is([class*="text-3xl"],[class*="text-4xl"],[class*="text-5xl"]):not([class*="text-white"]):not([class*="bg-accent-5"]):not([class*="bg-accent-6"]):not([class*="bg-accent-7"]):not(h1) { color:#AA151B !important; }
-main > div > :is(h1, h1 + p, h1 + p + p, [data-outil]) { background:#AA151B !important; box-shadow:0 0 0 100vmax #AA151B; clip-path:inset(-1.2rem -100vmax); margin-top:0 !important; margin-bottom:0 !important; }
-main > div > h1 { padding-top:1.4rem; padding-bottom:.6rem; clip-path:inset(-4rem -100vmax -1.2rem) !important; }
-main > div > :is(h1, h1 + p), main > div > :is(h1, h1 + p) *:not([class*="bg-"]) { color:#fff !important; }
-main > div > h1 + p { padding-bottom:1rem; }
-main > div > h1 + p + p, main > div > h1 + p + p * { color:#0F172A !important; }
-main > div > p[data-prix-du-jour] { background:#FFF7D6 !important; border:0 !important; border-left:6px solid #F1BF00 !important; margin-bottom:1rem !important; box-shadow:0 0 0 100vmax #AA151B; clip-path:inset(-1.2rem -100vmax -1rem) !important; }
-/* le bandeau du paragraphe sous le titre ne remonte plus sur le titre (jambages de p, g, y coupés) */
-main > div > h1 + p, main > div > h1 + p + p { clip-path:inset(0 -100vmax -1.2rem) !important; }
 /* texte replié de la note « d'où vient ce prix » : fond blanc propre, il reste sur la carte même quand le bandeau rouge est derrière */
 main [data-outil] [data-chrome] details :is(p, button) { background-color:#fff; }
+/* Bouton du menu du haut survolé ou ouvert : fond clair translucide, libellé blanc lisible (au lieu du blanc sur hover:bg-navy-50). */
+header nav[aria-label] .nav-dropdown-trigger:is(:hover,:focus-visible,[aria-expanded="true"]) { background:rgba(255,255,255,.16) !important; color:#fff !important; }
+/* Carte du simulateur dans le bandeau : sa marge basse ne double pas celle du bandeau. */
+main [data-bandeau] [data-outil] .rechner { margin-bottom:0; }
+/* Simulateur : le formulaire suit la lecture du résultat (plus de vide sous la colonne des champs). */
+@media (min-width:1024px) and (min-height:760px) { main .rechner > .grid > form { position:sticky; top:5.5rem; align-self:start; } }
 /* === fin de la charte du pays === */
