@@ -1,6 +1,6 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
-import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, REVIEW_CYCLE_MONTHS, SITE_NAMES } from '../../data/site-config';
+import { AUTHOR_NAME, CONTACT_EMAIL, LEYES_REVISADAS, REVIEW_CYCLE_MONTHS, SITE_NAMES } from '../../data/site-config';
 import { route } from '../../i18n/routes';
 import { displayDate } from '../../lib/format';
 const lang = 'en';
@@ -18,7 +18,7 @@ const lang = 'en';
     </ol>
     <p>We never use the press, blogs, forums or shop price lists as the source of a figure.</p>
     <h2>Review</h2>
-    <p>Every figure lives in a single file with its source and the date it was read, and every rule has automated tests. A full review happens at least every {REVIEW_CYCLE_MONTHS} months, sooner if a law changes. Last review: {displayDate(LAST_UPDATED, 'en-GB')}. The metal price is not reviewed by hand: it is read when the site is built and again when each page opens.</p>
+    <p>Every figure lives in a single file with its source and the date it was read, and every rule has automated tests. A full review happens at least every {REVIEW_CYCLE_MONTHS} months, sooner if a law changes. Last review: {displayDate(LEYES_REVISADAS, 'en-GB')}. The metal price is not reviewed by hand: it is read when the site is built and again when each page opens.</p>
     <h2>Corrections</h2>
     <p>Tell us about an error and we check it at the source and fix it within a few days.</p>
     <h2>Independence</h2>

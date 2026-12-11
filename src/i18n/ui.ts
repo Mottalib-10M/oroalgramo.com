@@ -16,7 +16,7 @@ const en: typeof es = {
   skipToContent: 'Skip to content', mainNav: 'Main navigation', breadcrumbLabel: 'Breadcrumb', breadcrumbHome: 'Home', menuOpen: 'Open menu',
   faqTitle: 'Questions before you sell or buy', faqHint: 'Tap a question to see the answer.', relatedCalculators: 'Work out next', sourcesTitle: 'Where the figures come from: the Spanish Official Gazette and a timed price', writtenBy: 'Worked out by',
   asOf: 'Rules as of', lastUpdated: 'updated from the Official Gazette on', footerValidated: 'Checked against Spanish Law 17/1985 on precious metals, Income Tax Act 35/2006, the transfer tax act, VAT Act 37/1992 and Law 7/2012, November 2026',
-  footerBrowser: 'Every sum runs in your browser · nothing you type is sent · the only request is for the metal price, from gold-api.com',
+  footerBrowser: 'All the arithmetic happens on your device · what you type never leaves it · the euro gold and silver price is the one thing fetched, from gold-api.com',
   footerDisclaimer: 'Oro al Gramo is an independent site published by Radif Partners: not a gold buyer, a jeweller or a bank. It buys, sells and tests nothing and takes no commission. Values are estimates only: they gauge the metal inside a piece and do not replace financial or tax advice. Metal prices come from gold-api.com with no guarantee of accuracy.',
   footerPopular: '',
   notFound: 'Nothing lives at this address. The gold price per gram by fineness and the offer checker are one click away.',

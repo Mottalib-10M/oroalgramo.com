@@ -10,7 +10,12 @@ export const CURRENCY = 'EUR';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-13';
+/** Dernier vrai changement du contenu, tiré de git par scripts/date-maj.mjs (MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
+/** Mise en ligne du site (datePublished). */
+export const DATE_PUBLISHED = '2026-11-14';
+/** Date de relecture des lois au BOE, affichée « Leyes e impuestos revisados el » : se change à la main après relecture. */
+export const LEYES_REVISADAS = '2026-11-13';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"es": "Editor independiente de calculadoras del valor del oro y la plata en España; no compra, no vende y no es un compro oro", "en": "Independent publisher of gold and silver value calculators for Spain; it does not buy or sell metal and is not a gold buyer"};
 export const AUTHOR_DESC: Record<string, string> = {"es": "Radif Partners publica Oro al Gramo, que convierte la cotización de la onza en euros en el valor del metal de las joyas y piezas españolas según las leyes de la Ley 17/1985 (oro 999, 916, 750, 585 y 375; plata 999, 925 y 800), calcula qué parte del metal paga la oferta de un comprador y explica el IRPF, el ITP y el IVA tal como los publica el BOE. No compra, no vende ni guarda nada, y ningún comprador paga por aparecer.", "en": "Radif Partners publishes Oro al Gramo, which turns the ounce price in euros into the metal value of Spanish jewellery by the finenesses Law 17/1985 sets (gold 999, 916, 750, 585 and 375; silver 999, 925 and 800), works out what share of the metal a buyer's offer pays, and explains Spanish income tax, transfer tax and VAT as the Official Gazette publishes them. It buys, sells and stores nothing, and no buyer pays for a mention."};

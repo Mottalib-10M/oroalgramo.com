@@ -1,6 +1,6 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
-import { AUTHOR_NAME, CONTACT_EMAIL, LAST_UPDATED, REVIEW_CYCLE_MONTHS, SITE_NAMES } from '../../data/site-config';
+import { AUTHOR_NAME, CONTACT_EMAIL, LEYES_REVISADAS, REVIEW_CYCLE_MONTHS, SITE_NAMES } from '../../data/site-config';
 import { route } from '../../i18n/routes';
 import { displayDate } from '../../lib/format';
 const lang = 'es';
@@ -18,7 +18,7 @@ const lang = 'es';
     </ol>
     <p>No usamos prensa, blogs, foros ni tarifas de comercios como fuente de una cifra.</p>
     <h2>Revisión</h2>
-    <p>Cada cifra vive en un único fichero con su fuente y su fecha de lectura, y cada regla tiene pruebas automáticas. Revisión completa al menos cada {REVIEW_CYCLE_MONTHS} meses, y antes si cambia una norma. Última revisión: {displayDate(LAST_UPDATED, 'es-ES')}. El precio del metal no se revisa a mano: se lee al construir el sitio y otra vez al abrir cada página.</p>
+    <p>Cada cifra vive en un único fichero con su fuente y su fecha de lectura, y cada regla tiene pruebas automáticas. Revisión completa al menos cada {REVIEW_CYCLE_MONTHS} meses, y antes si cambia una norma. Última revisión: {displayDate(LEYES_REVISADAS, 'es-ES')}. El precio del metal no se revisa a mano: se lee al construir el sitio y otra vez al abrir cada página.</p>
     <h2>Correcciones</h2>
     <p>Si nos avisas de un error, lo comprobamos en la fuente y corregimos en pocos días.</p>
     <h2>Independencia</h2>
